@@ -181,7 +181,7 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
 .q{display:flex;align-items:center;justify-content:space-between;padding:0 28px;font-size:25px}
 .q em{font-style:normal;font-family:var(--mono);font-size:18px;color:var(--ok);border:1.5px solid rgba(139,216,143,.5);padding:6px 12px;border-radius:999px}
 .mode{padding:24px 22px;display:flex;flex-direction:column;gap:10px}
-.mode b{font-size:26px}
+.mode b{font-size:22px}
 .mode small{font-family:var(--mono);font-size:15px;color:var(--copper)}
 .mode p{font-size:18px;color:var(--dim);line-height:1.5}
 .mode .stamp{top:auto;bottom:16px}
@@ -460,10 +460,10 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
           <p class="a reason" id="s3reason" style="left:120px;top:762px;width:1360px">Research one topic from four angles at once and gather it in one place → <b>fan-out/fan-in</b></p>
           <div class="w-card q" id="s3q1" style="left:700px;top:190px;width:800px;height:80px"><span>Are there two or more agents?</span><em id="s3a1">Yes · 4 researchers</em></div>
           <div class="w-card q" id="s3q2" style="left:700px;top:290px;width:800px;height:80px"><span>Must members talk to each other?</span><em id="s3a2">Yes · share findings</em></div>
-          <div class="w-card mode" style="left:700px;top:410px;width:250px;height:300px"><b>Agent team</b><small>Default</small><p>Members message each other directly and share one task list</p><code>TeamCreate<br>SendMessage<br>TaskCreate</code><em class="stamp">Chosen</em></div>
-          <div class="w-card mode" style="left:975px;top:410px;width:250px;height:300px"><b>Sub-agent</b><small>Alternative</small><p>Each works alone and returns only its result to the main session</p><code>Agent</code></div>
-          <div class="w-card mode" style="left:1250px;top:410px;width:250px;height:300px"><b>Hybrid</b><small>Mixed</small><p>Mixes the two modes phase by phase</p><code>Team + sub</code></div>
-          <p class="a note" id="s3note" style="left:700px;top:738px;width:800px">The rule is to build fan-out/fan-in as an agent team. A fact that one member finds can change another member’s research direction right away.</p>
+          <div class="w-card mode" style="left:700px;top:410px;width:250px;height:300px"><b>Persistent agents</b><small>Ongoing talk</small><p>Named members message each other and share tasks</p><code>Agent(name:)<br>SendMessage<br>TaskCreate</code><em class="stamp">Chosen</em></div>
+          <div class="w-card mode" style="left:975px;top:410px;width:250px;height:300px"><b>Workflow</b><small>Code-driven</small><p>A script runs agents in parallel and collects structured results</p><code>Workflow</code></div>
+          <div class="w-card mode" style="left:1250px;top:410px;width:250px;height:300px"><b>Sub-agent</b><small>One-shot</small><p>Each works alone and returns only its result to the main session</p><code>Agent</code></div>
+          <p class="a note" id="s3note" style="left:700px;top:738px;width:800px">Fan-out/fan-in usually runs as a workflow. Here, a fact that one member finds can change another member’s research direction right away, so the members run as persistent agents.</p>
         </section>
 
         <!-- ===== S4 PHASE 3 ===== -->
@@ -477,12 +477,12 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
             <div class="ln fm">---</div>
             <div class="ln h">## Core Role</div>
             <div class="ln h">## Work Principles</div>
-            <div class="ln h">## Input/Output Protocol</div>
+            <div class="ln h">## Input/Output Rules</div>
             <div class="ln h">## Error Handling</div>
-            <div class="ln h">## Team Communication Protocol</div>
+            <div class="ln h">## Communication Rules</div>
             <div class="ln sub">   → share news with background</div>
           </div>
-          <div class="a chipbox" id="s4chip1" style="left:110px;top:600px;width:280px"><code>model: "opus"</code><span>Set on every member call</span></div>
+          <div class="a chipbox" id="s4chip1" style="left:110px;top:600px;width:280px"><code>model: sonnet</code><span>Chosen per agent, by task</span></div>
           <div class="a chipbox bad" id="s4chip2" style="left:110px;top:690px;width:280px"><s>Role only in the call prompt</s><span>Not allowed · next session cannot reuse it</span></div>
         </section>
 
@@ -551,7 +551,7 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
             <span>Who · when · in what order</span>
           </div>
           <p class="a blabel" id="s6blabel" style="left:600px;top:584px;width:420px">Coordinates scattered members as one unit</p>
-          <div class="w-card proto" style="left:1060px;top:180px;width:460px;height:84px"><b>Team setup</b><code>TeamCreate(research-team)</code></div>
+          <div class="w-card proto" style="left:1060px;top:180px;width:460px;height:84px"><b>Start members</b><code>Agent(name:) × 4 · in one message</code></div>
           <div class="w-card proto" style="left:1060px;top:278px;width:460px;height:84px"><b>Task assignment</b><code>TaskCreate × 4 · with dependencies</code></div>
           <div class="w-card proto" style="left:1060px;top:376px;width:460px;height:84px"><b>Member-to-member messages</b><code>SendMessage · bypasses the leader</code></div>
           <div class="w-card proto" style="left:1060px;top:474px;width:460px;height:84px"><b>Handoff</b><code>_workspace/{phase}_{agent}_{artifact}.md</code></div>
@@ -652,7 +652,7 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
           <div class="w-card" id="s9prompt" style="left:110px;top:170px;width:640px;height:96px;padding:14px 24px"><div class="pr-lbl">NEW SESSION · USER REQUEST</div><div class="pr-body"><b class="gt">›</b><span id="s9t"></span></div></div>
           <div class="a chip2" id="s9c1" style="left:830px;top:186px;width:250px;height:68px"><code>CLAUDE.md</code><span>Checks the trigger rule</span></div>
           <div class="a chip2" id="s9c2" style="left:1160px;top:186px;width:340px;height:68px"><code>research-orchestrator</code><span>Orchestrator triggers</span></div>
-          <div class="a tag" id="s9tc" style="left:110px;top:406px;width:280px">TeamCreate(research-team)</div>
+          <div class="a tag" id="s9tc" style="left:110px;top:406px;width:280px">Agent(name:) × 4</div>
           <div class="a tag" id="s9tk" style="left:110px;top:598px;width:280px">TaskCreate × 4</div>
           <div class="a tag" id="s9rd" style="left:110px;top:598px;width:280px">Read 4 files, synthesize</div>
           <div class="a msg" id="s9m1" style="left:962px;top:572px;width:170px;--c:#F2C14E"><code>SendMessage</code><span>media → background<br>Shares funding news</span></div>
@@ -696,7 +696,7 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
           <div class="a s11sub" id="s11sub" style="left:110px;top:346px">Install it, then make this one-line request in your project.</div>
           <div class="a cmd" style="left:110px;top:428px;width:900px"><small>1 Add marketplace</small><code>/plugin marketplace add seanGSISG/harness</code></div>
           <div class="a cmd" style="left:110px;top:508px;width:900px"><small>2 Install plugin</small><code>/plugin install harness@harness-marketplace</code></div>
-          <div class="a env" id="s11env" style="left:110px;top:610px">Turn on agent teams · <code>CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1</code></div>
+          <div class="a env" id="s11env" style="left:110px;top:610px">No flags or environment variables needed</div>
           <div class="a conn2" id="s11conn" style="left:1330px;top:390px;width:150px;height:120px">harness</div>
         </section>
 
@@ -764,15 +764,15 @@ const CH=[
  {num:'INTRO',name:'One sentence becomes a team',phase:null,dur:10,rest:8.9,cap:'Ask “Build a harness” in Claude Code and the harness skill triggers. The harness reads that one-line request and goes through eight phases to build a team of specialist agents and the skills that team will use.'},
  {num:'PHASE 0',name:'Audit current state',phase:0,dur:8,rest:6.6,cap:'First, it checks whether the project already has a harness. .claude/agents/ and .claude/skills/ are empty and CLAUDE.md has no record, so it decides to build from scratch.'},
  {num:'PHASE 1',name:'Domain analysis',phase:1,dur:9,rest:7.6,cap:'It takes the request apart. It finds four areas to research, sees that the four tasks need not wait for each other’s results, and sees that they must merge into one report at the end. It also sets the tone of its explanations from the terms the user uses.'},
- {num:'PHASE 2',name:'Team architecture design',phase:2,dur:13,rest:11.6,cap:'It picks the team architecture that fits this job from six options. The job researches four angles at once and gathers the results in one place, so it picks fan-out/fan-in. Members must share what they find during research, so the execution mode is an agent team.'},
+ {num:'PHASE 2',name:'Team architecture design',phase:2,dur:13,rest:11.6,cap:'It picks the team architecture that fits this job from six options. The job researches four angles at once and gathers the results in one place, so it picks fan-out/fan-in. Members must share what they find during research, so the execution mode is persistent agents.'},
  {num:'PHASE 3',name:'Agent definition',phase:3,dur:10,rest:8.6,cap:'It makes one role file per team member. A Markdown file under .claude/agents/ records what the member owns, what it takes in and puts out, and whom it contacts and how. Only a saved file lets the next session call the same team again.'},
  {num:'PHASE 4',name:'Skill creation',phase:4,dur:12,rest:10.6,cap:'Agent files say who does the work. Skills say how to do it. Normally a skill keeps only its name and description in context. When it triggers, it reads its body, and it loads reference material only when needed.'},
  {num:'PHASE 5',name:'Integration & orchestration',phase:5,dur:13,rest:11.5,cap:'The orchestrator skill ties the members together. It sets who works when and in what order, where results go, and what to do on failure. CLAUDE.md keeps only the rule that calls this skill and the change history.'},
  {num:'PHASE 6',name:'Verification & testing',phase:6,dur:11,rest:9.6,cap:'It runs the new harness for real. It checks that the files are in place, that results improve with the skill, that the skill triggers only when it should, and that no data path breaks between steps.'},
  {num:'PHASE 7',name:'Harness evolution',phase:7,dur:10,rest:8.6,cap:'A harness is not built once and done. After each run, it takes feedback, picks what to fix among the skills, agents, and orchestrator, and records the change in the CLAUDE.md change history.'},
- {num:'RUN',name:'Running in the next session',phase:null,dur:14,rest:12.8,cap:'In a new session, a research request makes the CLAUDE.md rule call the orchestrator. The leader forms the team and hands out four tasks. Members message each other as they research and leave their results in _workspace/. The leader reads those files and writes the synthesis report.'},
+ {num:'RUN',name:'Running in the next session',phase:null,dur:14,rest:12.8,cap:'In a new session, a research request makes the CLAUDE.md rule call the orchestrator. The leader starts four named members and hands out four tasks. Members message each other as they research and leave their results in _workspace/. The leader reads those files and writes the synthesis report.'},
  {num:'RESULT',name:'Measuring the effect',phase:null,dur:10,rest:8.6,cap:'The author ran an A/B test on 15 software tasks. With the harness, the average quality score rose 60%, from 49.5 to 79.3, and it led on all 15 tasks. The harder the task, the bigger the gap. The author measured this; no third party has reproduced it yet.'},
- {num:'START',name:'Getting started',phase:null,dur:7,rest:6.0,last:true,cap:'Add the marketplace, install the plugin, and then ask “Build a harness” in your project. To use the agent team feature, set the environment variable CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1.'}
+ {num:'START',name:'Getting started',phase:null,dur:7,rest:6.0,last:true,cap:'Add the marketplace, install the plugin, and then ask “Build a harness” in your project. No flags or environment variables are needed.'}
 ];
 let acc=0; CH.forEach(c=>{c.start=acc; acc+=c.dur;}); const TOTAL=acc;
 

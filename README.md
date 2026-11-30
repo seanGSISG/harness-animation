@@ -13,7 +13,7 @@ It splits into 12 scenes the path from one request, "Build a research harness", 
 | Intro | A one-line request triggers the harness skill, and eight phases appear |
 | Phase 0 Audit current state | Checks existing agents, skills, and CLAUDE.md, and decides on a new build |
 | Phase 1 Domain analysis | Splits the request into 4 research tasks and 1 merge task, and finds the dependencies |
-| Phase 2 Team architecture design | From 6 team architectures, picks fan-out/fan-in, and picks agent team as the execution mode |
+| Phase 2 Team architecture design | From 6 team architectures, picks fan-out/fan-in, and picks persistent agents as the execution mode |
 | Phase 3 Agent definition | Makes a `.claude/agents/` role file for each team member |
 | Phase 4 Skill creation | Makes the skills, which load metadata, body, and references level by level |
 | Phase 5 Integration & orchestration | Ties the members together with an orchestrator skill and registers the rule in CLAUDE.md |
