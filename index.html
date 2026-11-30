@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>하네스 조립 라인</title>
-<meta name="description" content="revfactory/harness가 요청 한 줄을 에이전트 팀과 스킬로 바꾸는 여덟 단계를 2분짜리 애니메이션으로 보여 줍니다.">
-<meta property="og:title" content="하네스 조립 라인">
-<meta property="og:description" content="revfactory/harness가 요청 한 줄을 에이전트 팀과 스킬로 바꾸는 여덟 단계를 2분짜리 애니메이션으로 보여 줍니다.">
+<title>Harness Assembly Line</title>
+<meta name="description" content="A 2-minute animation of the eight phases seanGSISG/harness uses to turn a one-line request into an agent team and skills.">
+<meta property="og:title" content="Harness Assembly Line">
+<meta property="og:description" content="A 2-minute animation of the eight phases seanGSISG/harness uses to turn a one-line request into an agent team and skills.">
 <meta name="theme-color" content="#0C1214">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,7 +62,7 @@ h1{font-family:var(--display);font-weight:400;font-size:clamp(38px,6vw,64px);lin
 .cap-h{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
 .cap-num{font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--copper)}
 .cap-name{font-weight:700;font-size:18px}
-.cap-text{margin:0;color:var(--dim);max-width:78ch;font-size:16px}
+.cap-text{margin:0;color:var(--dim);max-width:78ch;font-size:16px;overflow-wrap:anywhere}
 .caption.swap{animation:capin .45s ease-out}
 @keyframes capin{from{opacity:.2}to{opacity:1}}
 @media (max-width:640px){
@@ -80,7 +80,7 @@ h1{font-family:var(--display);font-weight:400;font-size:clamp(38px,6vw,64px);lin
 .chap .cn{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--copper);display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
 .chap .cn em{font-style:normal;color:var(--dim)}
 .chap b{font-size:17px}
-.chap p{margin:0;font-size:14px;color:var(--dim);line-height:1.55}
+.chap p{margin:0;font-size:14px;color:var(--dim);line-height:1.55;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--rule);padding-top:18px;color:var(--dim);font-size:14px;display:grid;gap:8px}
 footer p{margin:0;max-width:90ch}
 kbd{font-family:var(--mono);font-size:12px;border:1px solid var(--rule);border-radius:5px;padding:1px 6px;background:var(--panel);color:var(--text)}
@@ -121,7 +121,7 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
 
 /* s0 intro */
 .s0-eyebrow{text-align:center;font-size:22px;letter-spacing:.14em;color:var(--copper)}
-.s0-title{text-align:center;font-size:124px;line-height:1.08}
+.s0-title{text-align:center;font-size:104px;line-height:1.08}
 .s0-title em{font-style:normal;color:var(--copper)}
 .prompt{background:#0B1113;border:1.5px solid var(--rule);border-radius:18px;padding:18px 28px 22px}
 .prompt-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
@@ -184,6 +184,7 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
 .mode b{font-size:26px}
 .mode small{font-family:var(--mono);font-size:15px;color:var(--copper)}
 .mode p{font-size:18px;color:var(--dim);line-height:1.5}
+.mode .stamp{top:auto;bottom:16px}
 .mode code{margin-top:auto;font-family:var(--mono);font-size:16px;line-height:1.6}
 
 /* nodes (shared) */
@@ -270,7 +271,7 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
 .ckw{flex:none;position:relative;width:30px;height:30px;border-radius:50%;border:2px solid var(--rule)}
 .ck{position:absolute;inset:-2px;border-radius:50%;background:var(--ok);color:#0C1214;display:grid;place-items:center;font-weight:700;font-size:17px}
 .p2 .sub{font-size:18px;color:var(--dim)}
-.lane{display:grid;grid-template-columns:170px 1fr;align-items:center;gap:16px;margin-top:24px}
+.lane{display:grid;grid-template-columns:200px 1fr;align-items:center;gap:16px;margin-top:24px}
 .lane span{font-size:19px}
 .bt{position:relative;overflow:hidden;background:var(--panel2);border-radius:8px}
 .lane .bt{height:30px}
@@ -343,14 +344,14 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
 .rv{font-family:var(--display);font-size:84px;line-height:1;font-variant-numeric:tabular-nums}
 .rt p{margin-top:10px !important;font-size:19px;color:var(--dim)}
 .rt h4{font-size:21px}
-.dif{display:grid;grid-template-columns:70px 1fr 64px;gap:10px;align-items:center;margin-top:14px;font-size:18px}
+.dif{display:grid;grid-template-columns:90px 1fr 64px;gap:10px;align-items:center;margin-top:14px;font-size:18px}
 .dif .bt{height:18px;border-radius:5px}
 .dif .bar{border-radius:5px}
 .dif em{font-style:normal;font-family:var(--mono);font-size:16px;text-align:right;color:var(--copper-hi)}
 .disc{font-family:var(--mono);font-size:18px;color:var(--dim);text-align:center}
 
 /* s11 */
-.s11big{font-size:112px;line-height:1.1}
+.s11big{font-size:96px;line-height:1.1}
 .s11sub{font-size:28px;color:var(--dim)}
 .cmd{display:flex;align-items:center;gap:20px;padding:0 24px;height:64px;border-radius:12px;background:#0B1113;border:1.5px solid var(--rule)}
 .cmd small{font-size:17px;color:var(--dim);width:170px;flex:none}
@@ -370,68 +371,68 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
 <div class="page">
   <header class="top">
     <div>
-      <div class="eyebrow">REVFACTORY/HARNESS · CLAUDE CODE 플러그인</div>
-      <h1>하네스 조립 라인</h1>
-      <p class="lede">harness는 ‘하네스 구성해줘’라는 요청 한 줄을 받아 전문 에이전트 팀과 그 팀이 쓸 스킬을 만드는 Claude Code 플러그인입니다. 리서치 팀 하나가 만들어지는 과정을 약 2분짜리 애니메이션으로 따라갑니다.</p>
+      <div class="eyebrow">SEANGSISG/HARNESS · CLAUDE CODE PLUGIN</div>
+      <h1>Harness Assembly Line</h1>
+      <p class="lede">harness is a Claude Code plugin. It takes a one-line request such as “Build a harness” and builds a team of specialist agents and the skills that team will use. This animation of about 2 minutes follows the build of one research team.</p>
     </div>
-    <a class="gh" href="https://github.com/revfactory/harness" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>
+    <a class="gh" href="https://github.com/seanGSISG/harness" target="_blank" rel="noopener">View on GitHub ↗</a>
   </header>
 
-  <section class="player" aria-label="하네스 작동 애니메이션">
-    <div class="stage" id="stage" title="클릭해서 재생하거나 멈춥니다">
+  <section class="player" aria-label="How the harness works: animation">
+    <div class="stage" id="stage" title="Click to play or pause">
       <div class="world" id="world" aria-hidden="true">
 
         <!-- ===== S0 INTRO ===== -->
         <section class="scene" id="s0">
           <svg class="wires" viewBox="0 0 1600 900"><path id="s0line" d="M205,502 L1395,502" fill="none" stroke="#3A4C52" stroke-width="3"/></svg>
-          <div class="a s0-eyebrow mono" id="s0eyebrow" style="left:0;top:118px;width:1600px">revfactory/harness · Claude Code 플러그인</div>
-          <h2 class="a s0-title disp" id="s0title" style="left:0;top:168px;width:1600px">문장 하나가<br><em>에이전트 팀</em>이 된다</h2>
+          <div class="a s0-eyebrow mono" id="s0eyebrow" style="left:0;top:118px;width:1600px">seanGSISG/harness · Claude Code plugin</div>
+          <h2 class="a s0-title disp" id="s0title" style="left:0;top:168px;width:1600px">One sentence<br>becomes an <em>agent team</em></h2>
           <div class="a prompt" id="s0prompt" style="left:250px;top:520px;width:1100px">
-            <div class="prompt-top"><span class="mono prompt-lbl">사용자 요청</span><span class="chip-trigger" id="s0chip">harness 스킬 발동</span></div>
+            <div class="prompt-top"><span class="mono prompt-lbl">USER REQUEST</span><span class="chip-trigger" id="s0chip">harness skill triggered</span></div>
             <p class="prompt-body"><b class="gt">›</b><span id="s0t1"></span><mark id="s0t2"></mark><span id="s0t3"></span><i class="cursor"></i></p>
           </div>
-          <div class="a s0-head disp" id="s0head" style="left:0;top:372px;width:1600px">이 요청이 여덟 단계를 거칩니다</div>
+          <div class="a s0-head disp" id="s0head" style="left:0;top:372px;width:1600px">This request goes through eight phases</div>
           <ol class="a stations" style="left:120px;top:470px;width:1360px">
-            <li class="st"><b>0</b><span>현황 감사</span></li>
-            <li class="st"><b>1</b><span>도메인 분석</span></li>
-            <li class="st"><b>2</b><span>팀 아키텍처 설계</span></li>
-            <li class="st"><b>3</b><span>에이전트 정의</span></li>
-            <li class="st"><b>4</b><span>스킬 생성</span></li>
-            <li class="st"><b>5</b><span>통합·오케스트레이션</span></li>
-            <li class="st"><b>6</b><span>검증·테스트</span></li>
-            <li class="st"><b>7</b><span>하네스 진화</span></li>
+            <li class="st"><b>0</b><span>Audit current state</span></li>
+            <li class="st"><b>1</b><span>Domain analysis</span></li>
+            <li class="st"><b>2</b><span>Team architecture design</span></li>
+            <li class="st"><b>3</b><span>Agent definition</span></li>
+            <li class="st"><b>4</b><span>Skill creation</span></li>
+            <li class="st"><b>5</b><span>Integration · orchestration</span></li>
+            <li class="st"><b>6</b><span>Verification · testing</span></li>
+            <li class="st"><b>7</b><span>Harness evolution</span></li>
           </ol>
-          <div class="a s0-out mono" id="s0out" style="left:0;top:664px;width:1600px">만들어지는 것 · <b>.claude/agents/</b> · <b>.claude/skills/</b> · <b>CLAUDE.md 포인터</b></div>
+          <div class="a s0-out mono" id="s0out" style="left:0;top:664px;width:1600px">Output · <b>.claude/agents/</b> · <b>.claude/skills/</b> · <b>CLAUDE.md pointer</b></div>
         </section>
 
         <!-- ===== S1 PHASE 0 ===== -->
         <section class="scene" id="s1">
           <svg class="wires" viewBox="0 0 1600 900"></svg>
-          <div class="w-card audit" style="left:120px;top:220px;width:520px;height:112px"><div class="mono path">.claude/agents/</div><div class="status">비어 있음</div><i class="beam"></i></div>
-          <div class="w-card audit" style="left:120px;top:360px;width:520px;height:112px"><div class="mono path">.claude/skills/</div><div class="status">비어 있음</div><i class="beam"></i></div>
-          <div class="w-card audit" style="left:120px;top:500px;width:520px;height:112px"><div class="mono path">CLAUDE.md</div><div class="status">하네스 기록 없음</div><i class="beam"></i></div>
-          <div class="a hub" id="s1hub" style="left:766px;top:382px">판정</div>
-          <div class="w-card res" style="left:960px;top:200px;width:520px;height:120px"><b>신규 구축</b><span>Phase 1부터 전부 실행</span><em class="stamp" id="s1stamp">이번 경로</em></div>
-          <div class="w-card res" style="left:960px;top:356px;width:520px;height:120px"><b>기존 확장</b><span>필요한 Phase만 골라 실행</span></div>
-          <div class="w-card res" style="left:960px;top:512px;width:520px;height:120px"><b>운영·유지보수</b><span>감사하고 어긋난 곳을 맞춤</span></div>
-          <p class="a note" id="s1note" style="left:120px;top:704px;width:1360px">감사 결과를 요약해 보고하고, 사용자에게 실행 계획을 확인받은 뒤 다음 단계로 넘어갑니다.</p>
+          <div class="w-card audit" style="left:120px;top:220px;width:520px;height:112px"><div class="mono path">.claude/agents/</div><div class="status">Empty</div><i class="beam"></i></div>
+          <div class="w-card audit" style="left:120px;top:360px;width:520px;height:112px"><div class="mono path">.claude/skills/</div><div class="status">Empty</div><i class="beam"></i></div>
+          <div class="w-card audit" style="left:120px;top:500px;width:520px;height:112px"><div class="mono path">CLAUDE.md</div><div class="status">No harness record</div><i class="beam"></i></div>
+          <div class="a hub" id="s1hub" style="left:766px;top:382px">Verdict</div>
+          <div class="w-card res" style="left:960px;top:200px;width:520px;height:120px"><b>New build</b><span>Run every phase from Phase 1</span><em class="stamp" id="s1stamp">This path</em></div>
+          <div class="w-card res" style="left:960px;top:356px;width:520px;height:120px"><b>Extend existing</b><span>Run only the phases you need</span></div>
+          <div class="w-card res" style="left:960px;top:512px;width:520px;height:120px"><b>Operate · maintain</b><span>Audit and fix what has drifted</span></div>
+          <p class="a note" id="s1note" style="left:120px;top:704px;width:1360px">It reports a summary of the audit, gets the user to confirm the execution plan, and then moves to the next phase.</p>
         </section>
 
         <!-- ===== S2 PHASE 1 ===== -->
         <section class="scene" id="s2">
-          <p class="a sent" id="s2sent" style="left:150px;top:176px;width:1300px">리서치 하네스 구성해줘. <span class="hl" data-c="#5AA2FF"><i style="background:#5AA2FF"></i>공식 발표</span>·<span class="hl" data-c="#F2C14E"><i style="background:#F2C14E"></i>미디어</span>·<span class="hl" data-c="#3CC8C0"><i style="background:#3CC8C0"></i>커뮤니티</span>·<span class="hl" data-c="#B08CFF"><i style="background:#B08CFF"></i>배경 자료</span>를 <span class="hl" data-c="#E7EEEB"><i style="background:#8FA29E"></i>동시에</span> 조사해서 <span class="hl" data-c="#E39258"><i style="background:#E39258"></i>종합 보고서</span>를 쓰는 팀으로.</p>
+          <p class="a sent" id="s2sent" style="left:150px;top:176px;width:1300px">Build a research harness: a team that researches <span class="hl" data-c="#5AA2FF"><i style="background:#5AA2FF"></i>official news</span>, <span class="hl" data-c="#F2C14E"><i style="background:#F2C14E"></i>media</span>, <span class="hl" data-c="#3CC8C0"><i style="background:#3CC8C0"></i>community</span>, and <span class="hl" data-c="#B08CFF"><i style="background:#B08CFF"></i>background</span> <span class="hl" data-c="#E7EEEB"><i style="background:#8FA29E"></i>in parallel</span> and writes a <span class="hl" data-c="#E39258"><i style="background:#E39258"></i>synthesis report</span>.</p>
           <div class="w-card an" style="left:120px;top:396px;width:430px;height:370px">
-            <div class="an-h"><b>작업 종류</b><span>조사 4건 · 통합 1건</span></div>
+            <div class="an-h"><b>Task types</b><span>4 research · 1 merge</span></div>
             <ul class="tasks">
-              <li style="--c:#5AA2FF">공식 발표 조사</li>
-              <li style="--c:#F2C14E">미디어·투자 조사</li>
-              <li style="--c:#3CC8C0">커뮤니티 반응 조사</li>
-              <li style="--c:#B08CFF">배경·경쟁 조사</li>
-              <li class="merge" style="--c:#E39258">종합 보고서 작성</li>
+              <li style="--c:#5AA2FF">Official news research</li>
+              <li style="--c:#F2C14E">Media · investment research</li>
+              <li style="--c:#3CC8C0">Community reaction research</li>
+              <li style="--c:#B08CFF">Background · rival research</li>
+              <li class="merge" style="--c:#E39258">Write synthesis report</li>
             </ul>
           </div>
           <div class="w-card an" style="left:585px;top:396px;width:430px;height:370px">
-            <div class="an-h"><b>의존 관계</b><span>병렬 가능</span></div>
+            <div class="an-h"><b>Dependencies</b><span>Parallelizable</span></div>
             <svg viewBox="0 0 380 190" width="380" height="190">
               <rect class="dep-bar" x="6" y="12" width="230" height="22" rx="6" fill="#5AA2FF"/>
               <rect class="dep-bar" x="6" y="56" width="230" height="22" rx="6" fill="#F2C14E"/>
@@ -441,14 +442,14 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
               <path class="dep-m" d="M236,67 C270,67 270,89 298,89" fill="none" stroke="#F2C14E" stroke-width="2.5"/>
               <path class="dep-m" d="M236,111 C270,111 270,89 298,89" fill="none" stroke="#3CC8C0" stroke-width="2.5"/>
               <path class="dep-m" d="M236,155 C270,155 270,89 298,89" fill="none" stroke="#B08CFF" stroke-width="2.5"/>
-              <g class="dep-box"><rect x="298" y="70" width="76" height="38" rx="8" fill="rgba(227,146,88,.16)" stroke="#E39258" stroke-width="2"/><text x="336" y="95" text-anchor="middle" class="svgt" style="fill:#F4B488">통합</text></g>
+              <g class="dep-box"><rect x="298" y="70" width="76" height="38" rx="8" fill="rgba(227,146,88,.16)" stroke="#E39258" stroke-width="2"/><text x="336" y="95" text-anchor="middle" class="svgt" style="fill:#F4B488">Merge</text></g>
             </svg>
-            <p class="an-p">네 가지 조사는 서로 결과를 기다리지 않습니다. 그래서 동시에 돌릴 수 있습니다.</p>
+            <p class="an-p">The four tasks do not wait for each other’s results, so they can run at once.</p>
           </div>
           <div class="w-card an" style="left:1050px;top:396px;width:430px;height:370px">
-            <div class="an-h"><b>사용자 수준</b><span>말투 조절</span></div>
-            <div class="meter"><div class="mtrack"><i class="knob" id="s2knob"></i></div><div class="ends"><span>처음 써 봄</span><span>능숙함</span></div></div>
-            <p class="an-p">요청에 쓴 용어와 질문 수준을 보고 설명할 때 쓸 단어를 고릅니다. 처음 쓰는 사람에게는 전문 용어를 풀어서 말합니다.</p>
+            <div class="an-h"><b>User level</b><span>Tone tuning</span></div>
+            <div class="meter"><div class="mtrack"><i class="knob" id="s2knob"></i></div><div class="ends"><span>First-timer</span><span>Expert</span></div></div>
+            <p class="an-p">It reads the terms and question level in the request and picks the words for its explanations. For a first-time user, it explains jargon in plain words.</p>
           </div>
         </section>
 
@@ -456,13 +457,13 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
         <section class="scene" id="s3">
           <div id="s3tiles"></div>
           <div class="a selector" id="s3sel" style="left:120px;top:190px;width:440px;height:250px"></div>
-          <p class="a reason" id="s3reason" style="left:120px;top:762px;width:1360px">같은 주제를 네 방향에서 동시에 조사해 한곳에 모으는 일 → <b>팬아웃/팬인</b></p>
-          <div class="w-card q" id="s3q1" style="left:700px;top:190px;width:800px;height:80px"><span>에이전트가 두 명 이상인가?</span><em id="s3a1">예 · 조사원 4명</em></div>
-          <div class="w-card q" id="s3q2" style="left:700px;top:290px;width:800px;height:80px"><span>팀원끼리 연락해야 하는가?</span><em id="s3a2">예 · 찾은 내용을 서로 나눔</em></div>
-          <div class="w-card mode" style="left:700px;top:410px;width:250px;height:300px"><b>에이전트 팀</b><small>기본값</small><p>팀원끼리 직접 메시지를 주고받고 작업 목록을 함께 씁니다</p><code>TeamCreate<br>SendMessage<br>TaskCreate</code><em class="stamp">선택</em></div>
-          <div class="w-card mode" style="left:975px;top:410px;width:250px;height:300px"><b>서브 에이전트</b><small>대안</small><p>각자 일하고 결과만 메인에 돌려줍니다</p><code>Agent</code></div>
-          <div class="w-card mode" style="left:1250px;top:410px;width:250px;height:300px"><b>하이브리드</b><small>혼합</small><p>단계마다 두 방식을 섞어 씁니다</p><code>팀 + 서브</code></div>
-          <p class="a note" id="s3note" style="left:700px;top:738px;width:800px">팬아웃/팬인은 에이전트 팀으로 짜는 것이 원칙입니다. 한 팀원이 찾은 사실이 다른 팀원의 조사 방향을 바로 바꿀 수 있기 때문입니다.</p>
+          <p class="a reason" id="s3reason" style="left:120px;top:762px;width:1360px">Research one topic from four angles at once and gather it in one place → <b>fan-out/fan-in</b></p>
+          <div class="w-card q" id="s3q1" style="left:700px;top:190px;width:800px;height:80px"><span>Are there two or more agents?</span><em id="s3a1">Yes · 4 researchers</em></div>
+          <div class="w-card q" id="s3q2" style="left:700px;top:290px;width:800px;height:80px"><span>Must members talk to each other?</span><em id="s3a2">Yes · share findings</em></div>
+          <div class="w-card mode" style="left:700px;top:410px;width:250px;height:300px"><b>Agent team</b><small>Default</small><p>Members message each other directly and share one task list</p><code>TeamCreate<br>SendMessage<br>TaskCreate</code><em class="stamp">Chosen</em></div>
+          <div class="w-card mode" style="left:975px;top:410px;width:250px;height:300px"><b>Sub-agent</b><small>Alternative</small><p>Each works alone and returns only its result to the main session</p><code>Agent</code></div>
+          <div class="w-card mode" style="left:1250px;top:410px;width:250px;height:300px"><b>Hybrid</b><small>Mixed</small><p>Mixes the two modes phase by phase</p><code>Team + sub</code></div>
+          <p class="a note" id="s3note" style="left:700px;top:738px;width:800px">The rule is to build fan-out/fan-in as an agent team. A fact that one member finds can change another member’s research direction right away.</p>
         </section>
 
         <!-- ===== S4 PHASE 3 ===== -->
@@ -472,27 +473,27 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
             <div class="code-h">.claude/agents/official-researcher.md</div>
             <div class="ln fm">---</div>
             <div class="ln"><i>name:</i> official-researcher</div>
-            <div class="ln"><i>description:</i> "공식 발표·블로그 조사"</div>
+            <div class="ln"><i>description:</i> "Official news, blogs"</div>
             <div class="ln fm">---</div>
-            <div class="ln h">## 핵심 역할</div>
-            <div class="ln h">## 작업 원칙</div>
-            <div class="ln h">## 입력/출력 프로토콜</div>
-            <div class="ln h">## 에러 핸들링</div>
-            <div class="ln h">## 팀 통신 프로토콜</div>
-            <div class="ln sub">   → background에게 관련 발표 공유</div>
+            <div class="ln h">## Core Role</div>
+            <div class="ln h">## Work Principles</div>
+            <div class="ln h">## Input/Output Protocol</div>
+            <div class="ln h">## Error Handling</div>
+            <div class="ln h">## Team Communication Protocol</div>
+            <div class="ln sub">   → share news with background</div>
           </div>
-          <div class="a chipbox" id="s4chip1" style="left:110px;top:600px;width:280px"><code>model: "opus"</code><span>모든 팀원 호출에 지정</span></div>
-          <div class="a chipbox bad" id="s4chip2" style="left:110px;top:690px;width:280px"><s>호출 프롬프트에만 역할 적기</s><span>금지 · 다음 세션에서 다시 쓸 수 없음</span></div>
+          <div class="a chipbox" id="s4chip1" style="left:110px;top:600px;width:280px"><code>model: "opus"</code><span>Set on every member call</span></div>
+          <div class="a chipbox bad" id="s4chip2" style="left:110px;top:690px;width:280px"><s>Role only in the call prompt</s><span>Not allowed · next session cannot reuse it</span></div>
         </section>
 
         <!-- ===== S5 PHASE 4 ===== -->
         <section class="scene" id="s5">
           <div class="a" id="s5a" style="inset:0">
             <svg class="wires" viewBox="0 0 1600 900"></svg>
-            <div class="a colh" style="left:110px;top:176px">에이전트 = 누가</div>
-            <div class="a colh" style="left:660px;top:176px">스킬 = 어떻게</div>
+            <div class="a colh" style="left:110px;top:176px">Agent = who</div>
+            <div class="a colh" style="left:660px;top:176px">Skill = how</div>
             <div class="w-card folder" style="left:660px;top:282px;width:400px;height:180px">
-              <div class="fh"><span>skills/web-research/</span><em class="badge" id="s5badge">4명 공유</em></div>
+              <div class="fh"><span>skills/web-research/</span><em class="badge" id="s5badge">Used by 4</em></div>
               <ul><li>├ SKILL.md</li><li>├ references/sources.md</li><li>└ scripts/dedupe.py</li></ul>
             </div>
             <div class="w-card folder" style="left:660px;top:560px;width:400px;height:150px">
@@ -500,44 +501,44 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
               <ul><li>├ SKILL.md</li><li>└ references/citation.md</li></ul>
             </div>
             <div class="w-card desc" id="s5desc" style="left:1110px;top:200px;width:390px;height:540px">
-              <h4>description 쓰는 법</h4>
-              <p class="dp">스킬이 발동할지는 이 설명 한 줄로 정해집니다.</p>
-              <div class="ex bad" id="s5bad"><small>약한 설명</small><span class="sw">리서치를 돕는 스킬<i id="s5strike"></i></span></div>
-              <div class="ex good" id="s5good"><small>적극적인 설명</small>공식·미디어·커뮤니티·학술 자료를 찾아 출처와 함께 정리한다. ‘조사’, ‘동향’, ‘찾아줘’라는 말이 나오면 반드시 이 스킬을 쓴다.</div>
-              <p class="dp">Claude는 스킬을 아껴 쓰는 편이라, 설명을 적극적으로 써야 제때 발동합니다.</p>
+              <h4>How to write a description</h4>
+              <p class="dp">This one line decides whether the skill triggers.</p>
+              <div class="ex bad" id="s5bad"><small>WEAK</small><span class="sw">A skill that helps with research<i id="s5strike"></i></span></div>
+              <div class="ex good" id="s5good"><small>ASSERTIVE</small>Finds official, media, community, and academic sources and organizes them with citations. Always use this skill when the request says “research”, “trends”, or “find”.</div>
+              <p class="dp">Claude tends to under-use skills, so write the description assertively to make it trigger on time.</p>
             </div>
           </div>
           <div class="a" id="s5b" style="inset:0">
-            <div class="a glabel" id="s5glabel" style="left:130px;top:178px;width:210px">컨텍스트 창</div>
+            <div class="a glabel" id="s5glabel" style="left:130px;top:178px;width:210px">Context window</div>
             <div class="a gauge" id="s5gauge" style="left:150px;top:220px;width:170px;height:560px">
-              <div class="free" id="s5free">남은 공간<br>그대로</div>
+              <div class="free" id="s5free">Free space<br>untouched</div>
               <i class="sl ms" style="bottom:10px;height:14px;background:#5AA2FF"></i>
               <i class="sl ms" style="bottom:28px;height:14px;background:#E39258"></i>
               <i class="sl ms" style="bottom:46px;height:14px;background:#3CC8C0"></i>
               <i class="sl ms" style="bottom:64px;height:14px;background:#B08CFF"></i>
               <i class="sl ms" style="bottom:82px;height:14px;background:#F2C14E"></i>
               <i class="sl ms" style="bottom:100px;height:14px;background:#56686C"></i>
-              <div class="sl gbody" id="s5body" style="bottom:122px;height:170px">web-research<br>SKILL.md 본문</div>
+              <div class="sl gbody" id="s5body" style="bottom:122px;height:170px">web-research<br>SKILL.md body</div>
               <div class="sl grefs" id="s5ref" style="bottom:298px;height:80px">sources-kr.md</div>
             </div>
             <div class="w-card layer" id="s5r1" style="left:420px;top:220px;width:1080px;height:128px">
-              <div class="ly-k"><small>1단계</small>메타데이터</div>
-              <div class="ly-v"><span class="mono">name + description</span><br>약 100단어</div>
-              <div class="ly-when">항상 올라가 있음</div>
+              <div class="ly-k"><small>LEVEL 1</small>Metadata</div>
+              <div class="ly-v"><span class="mono">name + description</span><br>about 100 words</div>
+              <div class="ly-when">Always loaded</div>
             </div>
             <div class="w-card layer" id="s5r2" style="left:420px;top:366px;width:1080px;height:128px">
-              <div class="ly-k"><small>2단계</small>SKILL.md 본문</div>
-              <div class="ly-v">작업 절차와 판단 기준<br>500줄 이내</div>
-              <div class="ly-when">스킬이 발동할 때</div>
+              <div class="ly-k"><small>LEVEL 2</small>SKILL.md body</div>
+              <div class="ly-v">Work steps and decision criteria<br>500 lines or fewer</div>
+              <div class="ly-when">When triggered</div>
             </div>
             <div class="w-card layer" id="s5r3" style="left:420px;top:512px;width:1080px;height:200px">
-              <div class="ly-k"><small>3단계</small>references/</div>
-              <div class="ly-v">분량 제한 없음 · scripts/는 읽지 않고 실행
-                <div class="refrow"><span class="ref">sources-kr.md</span><span class="ref off">sources-global.md · 안 읽음</span></div>
+              <div class="ly-k"><small>LEVEL 3</small>references/</div>
+              <div class="ly-v">No size limit · scripts/ run without being read
+                <div class="refrow"><span class="ref">sources-kr.md</span><span class="ref off">sources-global.md · not read</span></div>
               </div>
-              <div class="ly-when">필요할 때만</div>
+              <div class="ly-when">Only when needed</div>
             </div>
-            <div class="w-card req" id="s5req" style="left:420px;top:740px;width:1080px;height:64px"><span class="mono">요청 ›</span>AI 반도체 동향 조사해줘<em>web-research 설명과 일치 → 본문 읽기</em></div>
+            <div class="w-card req" id="s5req" style="left:420px;top:740px;width:1080px;height:64px"><span class="mono">Request ›</span>Research AI chip trends<em>Matches web-research description → read body</em></div>
           </div>
         </section>
 
@@ -546,54 +547,54 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
           <svg class="wires" viewBox="0 0 1600 900"></svg>
           <div class="a conn" id="s6conn" style="left:640px;top:340px;width:340px;height:226px">
             <div class="mono">research-orchestrator</div>
-            <b>오케스트레이터 스킬</b>
-            <span>누가 · 언제 · 어떤 순서로</span>
+            <b>Orchestrator skill</b>
+            <span>Who · when · in what order</span>
           </div>
-          <p class="a blabel" id="s6blabel" style="left:600px;top:584px;width:420px">흩어진 팀원을 한 묶음으로 조율합니다</p>
-          <div class="w-card proto" style="left:1060px;top:180px;width:460px;height:84px"><b>팀 구성</b><code>TeamCreate(research-team)</code></div>
-          <div class="w-card proto" style="left:1060px;top:278px;width:460px;height:84px"><b>작업 배분</b><code>TaskCreate × 4 · 의존 관계 포함</code></div>
-          <div class="w-card proto" style="left:1060px;top:376px;width:460px;height:84px"><b>팀원끼리 연락</b><code>SendMessage · 리더를 거치지 않음</code></div>
-          <div class="w-card proto" style="left:1060px;top:474px;width:460px;height:84px"><b>결과 전달</b><code>_workspace/{phase}_{agent}_{artifact}.md</code></div>
-          <div class="w-card proto" style="left:1060px;top:572px;width:460px;height:84px"><b>실패 대응</b><span>한 번 다시 시도하고, 또 실패하면 누락을 적고 진행</span></div>
-          <p class="a note" id="s6note" style="left:1060px;top:680px;width:460px;font-size:19px">조율은 작업 목록으로, 산출물은 파일로, 급한 소식은 메시지로 주고받습니다.</p>
+          <p class="a blabel" id="s6blabel" style="left:600px;top:584px;width:420px">Coordinates scattered members as one unit</p>
+          <div class="w-card proto" style="left:1060px;top:180px;width:460px;height:84px"><b>Team setup</b><code>TeamCreate(research-team)</code></div>
+          <div class="w-card proto" style="left:1060px;top:278px;width:460px;height:84px"><b>Task assignment</b><code>TaskCreate × 4 · with dependencies</code></div>
+          <div class="w-card proto" style="left:1060px;top:376px;width:460px;height:84px"><b>Member-to-member messages</b><code>SendMessage · bypasses the leader</code></div>
+          <div class="w-card proto" style="left:1060px;top:474px;width:460px;height:84px"><b>Handoff</b><code>_workspace/{phase}_{agent}_{artifact}.md</code></div>
+          <div class="w-card proto" style="left:1060px;top:572px;width:460px;height:84px"><b>On failure</b><span>Retry once; if it fails again, note the gap and go on</span></div>
+          <p class="a note" id="s6note" style="left:1060px;top:680px;width:460px;font-size:19px">Coordinate through the task list, pass outputs as files, and send urgent news as messages.</p>
           <div class="w-card claude" id="s6claude" style="left:100px;top:650px;width:880px;height:178px">
-            <div class="ch">CLAUDE.md <em>새 세션마다 읽힘</em></div>
-            <div class="ty" data-t="## 하네스: 리서치"></div>
-            <div class="ty" data-t="트리거: 리서치 요청이면 research-orchestrator 스킬 사용"></div>
-            <div class="ty" data-t="변경 이력: 2026-09-26 · 초기 구성 · 전체"></div>
-            <span class="keep" id="s6keep">에이전트·스킬 목록은 적지 않음</span>
+            <div class="ch">CLAUDE.md <em>Read in every new session</em></div>
+            <div class="ty" data-t="## Harness: Research"></div>
+            <div class="ty" data-t="Trigger: on a research request, use the research-orchestrator skill"></div>
+            <div class="ty" data-t="Change history: 2026-09-26 · Initial setup · All"></div>
+            <span class="keep" id="s6keep">Does not list agents or skills</span>
           </div>
         </section>
 
         <!-- ===== S7 PHASE 6 ===== -->
         <section class="scene" id="s7">
           <div class="w-card panel p1" style="left:110px;top:175px;width:675px;height:320px">
-            <h4>구조 검증 <small>파일 · 이름 · 참조</small></h4>
+            <h4>Structure check <small>files · names · references</small></h4>
             <ul>
-              <li><span class="ckw"><b class="ck">✓</b></span>에이전트 파일 4개가 .claude/agents/에 있다</li>
-              <li><span class="ckw"><b class="ck">✓</b></span>스킬마다 name과 description이 있다</li>
-              <li><span class="ckw"><b class="ck">✓</b></span>에이전트끼리 부르는 이름이 서로 맞다</li>
-              <li><span class="ckw"><b class="ck">✓</b></span>만들 필요 없는 커맨드 파일이 없다</li>
+              <li><span class="ckw"><b class="ck">✓</b></span>4 agent files exist in .claude/agents/</li>
+              <li><span class="ckw"><b class="ck">✓</b></span>Every skill has a name and a description</li>
+              <li><span class="ckw"><b class="ck">✓</b></span>Agents call each other by matching names</li>
+              <li><span class="ckw"><b class="ck">✓</b></span>No unneeded command files exist</li>
             </ul>
           </div>
           <div class="w-card panel p2" style="left:815px;top:175px;width:675px;height:320px">
-            <h4>스킬 효과 비교 <small>with-skill vs without-skill</small></h4>
-            <p class="sub">같은 요청을 스킬이 있을 때와 없을 때 한 번씩 실행해 결과를 견줍니다.</p>
-            <div class="lane"><span>스킬 있음</span><div class="bt"><i class="bar" style="width:82%;background:#E39258"></i></div></div>
-            <div class="lane"><span>스킬 없음<span class="tagx">기준선</span></span><div class="bt"><i class="bar" style="width:52%;background:#56686C"></i></div></div>
+            <h4>Skill effect <small>with-skill vs without-skill</small></h4>
+            <p class="sub">Run the same request once with the skill and once without, and compare the results.</p>
+            <div class="lane"><span>With skill</span><div class="bt"><i class="bar" style="width:82%;background:#E39258"></i></div></div>
+            <div class="lane"><span>No skill<span class="tagx">baseline</span></span><div class="bt"><i class="bar" style="width:52%;background:#56686C"></i></div></div>
           </div>
           <div class="w-card panel p3" style="left:110px;top:520px;width:675px;height:320px">
-            <h4>발동 검증 <small>should / should-not</small></h4>
+            <h4>Trigger check <small>should / should-not</small></h4>
             <ul>
-              <li>“A사 최근 투자 소식 모아줘”<span class="vd y">발동</span></li>
-              <li>“지난번 조사 다시 정리해줘”<span class="vd y">발동</span></li>
-              <li>“이 보고서 맞춤법만 봐줘”<span class="vd n">발동 안 함</span></li>
-              <li>“엑셀 차트를 PNG로 뽑아줘”<span class="vd n">발동 안 함</span></li>
+              <li>“Collect recent funding news on Company A”<span class="vd y">Triggers</span></li>
+              <li>“Reorganize last time’s research”<span class="vd y">Triggers</span></li>
+              <li>“Only check this report’s spelling”<span class="vd n">No trigger</span></li>
+              <li>“Export the Excel chart as a PNG”<span class="vd n">No trigger</span></li>
             </ul>
-            <p class="foot">발동해야 할 표현과 헷갈리지만 발동하면 안 되는 표현을 8~10개씩 시험합니다.</p>
+            <p class="foot">Test 8–10 phrases that must trigger and 8–10 near-misses that must not.</p>
           </div>
           <div class="w-card panel p4" style="left:815px;top:520px;width:675px;height:320px">
-            <h4>드라이런 <small>데이터 경로 점검</small></h4>
+            <h4>Dry run <small>data path check</small></h4>
             <svg class="p4svg" viewBox="0 0 615 150" width="615" height="150">
               <line class="lk" x1="58" y1="50" x2="152" y2="50" stroke="#4A5E64" stroke-width="3"/>
               <line class="lk" x1="188" y1="50" x2="282" y2="50" stroke="#4A5E64" stroke-width="3"/>
@@ -608,15 +609,15 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
               <circle class="nd" cx="300" cy="50" r="18" fill="#1B2A2F" stroke="#4A5E64" stroke-width="3"/>
               <circle class="nd" cx="430" cy="50" r="18" fill="#1B2A2F" stroke="#4A5E64" stroke-width="3"/>
               <circle class="nd" cx="560" cy="50" r="18" fill="#1B2A2F" stroke="#4A5E64" stroke-width="3"/>
-              <text class="svgt" x="40" y="104" text-anchor="middle">준비</text>
-              <text class="svgt" x="170" y="104" text-anchor="middle">팀 구성</text>
-              <text class="svgt" x="300" y="104" text-anchor="middle">조사</text>
-              <text class="svgt" x="430" y="104" text-anchor="middle">통합</text>
-              <text class="svgt" x="560" y="104" text-anchor="middle">정리</text>
+              <text class="svgt" x="40" y="104" text-anchor="middle">Prep</text>
+              <text class="svgt" x="170" y="104" text-anchor="middle">Team setup</text>
+              <text class="svgt" x="300" y="104" text-anchor="middle">Research</text>
+              <text class="svgt" x="430" y="104" text-anchor="middle">Merge</text>
+              <text class="svgt" x="560" y="104" text-anchor="middle">Wrap-up</text>
               <path id="s7path" d="M40,50 L560,50" fill="none" stroke="none"/>
             </svg>
-            <p class="foot" style="max-width:420px">앞 단계의 출력이 다음 단계의 입력과 맞는지 차례로 확인합니다.</p>
-            <span class="okpill" id="s7ok">끊긴 구간 0곳</span>
+            <p class="foot" style="max-width:420px">Check, step by step, that each step’s output matches the next step’s input.</p>
+            <span class="okpill" id="s7ok">0 broken links</span>
           </div>
         </section>
 
@@ -626,39 +627,39 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
             <circle id="s8ring" cx="380" cy="470" r="180" fill="none" stroke="#3A4C52" stroke-width="3"/>
             <g id="s8orb"><circle cx="380" cy="290" r="22" fill="#E39258" opacity=".22"/><circle cx="380" cy="290" r="9" fill="#E39258"/></g>
           </svg>
-          <div class="a stn" style="left:318px;top:266px">실행</div>
-          <div class="a stn" style="left:498px;top:446px">피드백</div>
-          <div class="a stn" style="left:318px;top:626px">수정</div>
-          <div class="a stn" style="left:138px;top:446px">기록</div>
-          <div class="a loopc disp" id="s8center" style="left:230px;top:424px;width:300px">실행할 때마다<br>조금씩 고친다</div>
-          <div class="a team" id="s8team" style="left:140px;top:744px;width:520px"><span>팀원</span><i style="background:#5AA2FF"></i><i style="background:#F2C14E"></i><i style="background:#3CC8C0"></i><i style="background:#B08CFF"></i><i id="s8newdot" style="background:#F06FA8"></i><em id="s8newlbl">regulation 합류</em></div>
-          <div class="a fb" style="left:720px;top:180px"><div class="bub">“분석이 너무 얕아”</div><svg class="arr" width="60" height="20" viewBox="0 0 60 20"><path d="M2,10 L52,10 M43,3 L53,10 L43,17" fill="none" stroke="#8FA29E" stroke-width="2.5" stroke-linecap="round"/></svg><div class="tgt" style="--c:#5AA2FF"><small>스킬 수정</small><code>web-research · 깊이 기준 추가</code></div></div>
-          <div class="a fb" style="left:720px;top:296px"><div class="bub">“규제 쪽도 조사해 줘”</div><svg class="arr" width="60" height="20" viewBox="0 0 60 20"><path d="M2,10 L52,10 M43,3 L53,10 L43,17" fill="none" stroke="#8FA29E" stroke-width="2.5" stroke-linecap="round"/></svg><div class="tgt" style="--c:#F06FA8"><small>에이전트 추가</small><code>regulation-researcher.md</code></div></div>
-          <div class="a fb" style="left:720px;top:412px"><div class="bub">“검증을 먼저 하자”</div><svg class="arr" width="60" height="20" viewBox="0 0 60 20"><path d="M2,10 L52,10 M43,3 L53,10 L43,17" fill="none" stroke="#8FA29E" stroke-width="2.5" stroke-linecap="round"/></svg><div class="tgt" style="--c:#E39258"><small>오케스트레이터 수정</small><code>Phase 순서 변경</code></div></div>
+          <div class="a stn" style="left:318px;top:266px">Run</div>
+          <div class="a stn" style="left:498px;top:446px">Feedback</div>
+          <div class="a stn" style="left:318px;top:626px">Fix</div>
+          <div class="a stn" style="left:138px;top:446px">Log</div>
+          <div class="a loopc disp" id="s8center" style="left:230px;top:424px;width:300px">Fix a bit<br>every run</div>
+          <div class="a team" id="s8team" style="left:140px;top:744px;width:520px"><span>Members</span><i style="background:#5AA2FF"></i><i style="background:#F2C14E"></i><i style="background:#3CC8C0"></i><i style="background:#B08CFF"></i><i id="s8newdot" style="background:#F06FA8"></i><em id="s8newlbl">regulation joins</em></div>
+          <div class="a fb" style="left:720px;top:180px"><div class="bub">“The analysis is too shallow”</div><svg class="arr" width="60" height="20" viewBox="0 0 60 20"><path d="M2,10 L52,10 M43,3 L53,10 L43,17" fill="none" stroke="#8FA29E" stroke-width="2.5" stroke-linecap="round"/></svg><div class="tgt" style="--c:#5AA2FF"><small>Edit skill</small><code>web-research · add depth criteria</code></div></div>
+          <div class="a fb" style="left:720px;top:296px"><div class="bub">“Research regulation too”</div><svg class="arr" width="60" height="20" viewBox="0 0 60 20"><path d="M2,10 L52,10 M43,3 L53,10 L43,17" fill="none" stroke="#8FA29E" stroke-width="2.5" stroke-linecap="round"/></svg><div class="tgt" style="--c:#F06FA8"><small>Add agent</small><code>regulation-researcher.md</code></div></div>
+          <div class="a fb" style="left:720px;top:412px"><div class="bub">“Let’s verify first”</div><svg class="arr" width="60" height="20" viewBox="0 0 60 20"><path d="M2,10 L52,10 M43,3 L53,10 L43,17" fill="none" stroke="#8FA29E" stroke-width="2.5" stroke-linecap="round"/></svg><div class="tgt" style="--c:#E39258"><small>Edit orchestrator</small><code>Reorder phases</code></div></div>
           <div class="w-card log" id="s8log" style="left:720px;top:540px;width:780px;height:300px">
-            <div class="lh">CLAUDE.md · 변경 이력</div>
-            <div class="lr hd"><span>날짜</span><span>변경 내용</span><span>대상</span><span>사유</span></div>
-            <div class="lr"><span class="d">2026-09-26</span><span>초기 구성</span><span class="mono">전체</span><span>-</span></div>
-            <div class="lr nw"><span class="d">2026-09-29</span><span>깊이 기준 추가</span><span class="mono">skills/web-research</span><span>“분석이 얕다”</span></div>
-            <div class="lr nw"><span class="d">2026-10-02</span><span>규제 조사원 추가</span><span class="mono">agents/regulation-researcher.md</span><span>규제 관점 누락</span></div>
-            <div class="lr nw"><span class="d">2026-10-05</span><span>검증 단계 앞당김</span><span class="mono">skills/research-orchestrator</span><span>“검증 먼저”</span></div>
+            <div class="lh">CLAUDE.md · Change history</div>
+            <div class="lr hd"><span>Date</span><span>Change</span><span>Target</span><span>Reason</span></div>
+            <div class="lr"><span class="d">2026-09-26</span><span>Initial setup</span><span class="mono">All</span><span>-</span></div>
+            <div class="lr nw"><span class="d">2026-09-29</span><span>Add depth criteria</span><span class="mono">skills/web-research</span><span>“Too shallow”</span></div>
+            <div class="lr nw"><span class="d">2026-10-02</span><span>Add regulation researcher</span><span class="mono">agents/regulation-researcher.md</span><span>No regulation angle</span></div>
+            <div class="lr nw"><span class="d">2026-10-05</span><span>Verify earlier</span><span class="mono">skills/research-orchestrator</span><span>“Verify first”</span></div>
           </div>
         </section>
 
         <!-- ===== S9 RUN ===== -->
         <section class="scene" id="s9">
           <svg class="wires" viewBox="0 0 1600 900"></svg>
-          <div class="w-card" id="s9prompt" style="left:110px;top:170px;width:640px;height:96px;padding:14px 24px"><div class="pr-lbl">새 세션 · 사용자 요청</div><div class="pr-body"><b class="gt">›</b><span id="s9t"></span></div></div>
-          <div class="a chip2" id="s9c1" style="left:830px;top:186px;width:250px;height:68px"><code>CLAUDE.md</code><span>트리거 규칙 확인</span></div>
-          <div class="a chip2" id="s9c2" style="left:1160px;top:186px;width:340px;height:68px"><code>research-orchestrator</code><span>오케스트레이터 발동</span></div>
+          <div class="w-card" id="s9prompt" style="left:110px;top:170px;width:640px;height:96px;padding:14px 24px"><div class="pr-lbl">NEW SESSION · USER REQUEST</div><div class="pr-body"><b class="gt">›</b><span id="s9t"></span></div></div>
+          <div class="a chip2" id="s9c1" style="left:830px;top:186px;width:250px;height:68px"><code>CLAUDE.md</code><span>Checks the trigger rule</span></div>
+          <div class="a chip2" id="s9c2" style="left:1160px;top:186px;width:340px;height:68px"><code>research-orchestrator</code><span>Orchestrator triggers</span></div>
           <div class="a tag" id="s9tc" style="left:110px;top:406px;width:280px">TeamCreate(research-team)</div>
           <div class="a tag" id="s9tk" style="left:110px;top:598px;width:280px">TaskCreate × 4</div>
-          <div class="a tag" id="s9rd" style="left:110px;top:598px;width:280px">파일 4개 읽고 종합</div>
-          <div class="a msg" id="s9m1" style="left:962px;top:572px;width:170px;--c:#F2C14E"><code>SendMessage</code><span>media → background<br>투자 뉴스 공유</span></div>
-          <div class="a msg" id="s9m2" style="left:950px;top:500px;width:180px;--c:#3CC8C0"><code>SendMessage</code><span>community → media<br>커뮤니티 반응 전달</span></div>
+          <div class="a tag" id="s9rd" style="left:110px;top:598px;width:280px">Read 4 files, synthesize</div>
+          <div class="a msg" id="s9m1" style="left:962px;top:572px;width:170px;--c:#F2C14E"><code>SendMessage</code><span>media → background<br>Shares funding news</span></div>
+          <div class="a msg" id="s9m2" style="left:950px;top:500px;width:180px;--c:#3CC8C0"><code>SendMessage</code><span>community → media<br>Passes on reactions</span></div>
           <div class="w-card ws" id="s9ws" style="left:1150px;top:320px;width:360px;height:300px">
             <div class="wh">_workspace/</div>
-            <span class="empty" id="s9empty">아직 비어 있음</span>
+            <span class="empty" id="s9empty">Still empty</span>
             <ul>
               <li style="--c:#5AA2FF">03_official_findings.md</li>
               <li style="--c:#F2C14E">03_media_findings.md</li>
@@ -666,36 +667,36 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
               <li style="--c:#B08CFF">03_background_findings.md</li>
             </ul>
           </div>
-          <div class="a final" id="s9final" style="left:1150px;top:650px;width:360px;height:150px"><small>최종 산출물</small><b>종합보고서.md</b><span>서로 다른 정보는 출처를 함께 적음</span></div>
+          <div class="a final" id="s9final" style="left:1150px;top:650px;width:360px;height:150px"><small>FINAL OUTPUT</small><b>synthesis-report.md</b><span>Conflicts are noted with sources</span></div>
         </section>
 
         <!-- ===== S10 RESULT ===== -->
         <section class="scene" id="s10">
-          <div class="a" id="s10lbl" style="left:110px;top:178px;font-size:26px;color:var(--dim)">평균 품질 점수 향상</div>
+          <div class="a" id="s10lbl" style="left:110px;top:178px;font-size:26px;color:var(--dim)">Average quality score gain</div>
           <div class="a big" id="s10big" style="left:100px;top:214px"><span id="s10bign">+60%</span></div>
-          <div class="a bigsub" id="s10sub" style="left:110px;top:456px">49.5점 → 79.3점</div>
-          <div class="a cmp" style="left:780px;top:206px;width:720px"><span>하네스 없이</span><em id="s10v1">49.5</em><div class="bt"><i class="bar" style="width:356px;background:#56686C"></i></div></div>
-          <div class="a cmp" style="left:780px;top:316px;width:720px"><span>하네스 사용</span><em id="s10v2" style="color:var(--copper-hi)">79.3</em><div class="bt"><i class="bar" style="width:571px;background:#E39258"></i></div></div>
+          <div class="a bigsub" id="s10sub" style="left:110px;top:456px">49.5 → 79.3 points</div>
+          <div class="a cmp" style="left:780px;top:206px;width:720px"><span>Without harness</span><em id="s10v1">49.5</em><div class="bt"><i class="bar" style="width:356px;background:#56686C"></i></div></div>
+          <div class="a cmp" style="left:780px;top:316px;width:720px"><span>With harness</span><em id="s10v2" style="color:var(--copper-hi)">79.3</em><div class="bt"><i class="bar" style="width:571px;background:#E39258"></i></div></div>
           <div class="a axis" id="s10axis" style="left:780px;top:422px;width:720px"><span style="left:0">0</span><span style="left:180px">25</span><span style="left:360px">50</span><span style="left:540px">75</span><span style="left:720px">100</span></div>
-          <div class="w-card rt" style="left:110px;top:530px;width:440px;height:220px"><div class="rv" id="s10w">15/15</div><p>과제 15개 모두에서 하네스를 쓴 쪽의 점수가 높았습니다.</p></div>
-          <div class="w-card rt" style="left:580px;top:530px;width:440px;height:220px"><div class="rv" id="s10v">−32%</div><p>결과물 품질의 편차가 줄었습니다.</p></div>
+          <div class="w-card rt" style="left:110px;top:530px;width:440px;height:220px"><div class="rv" id="s10w">15/15</div><p>The harness side scored higher on all 15 tasks.</p></div>
+          <div class="w-card rt" style="left:580px;top:530px;width:440px;height:220px"><div class="rv" id="s10v">−32%</div><p>Output quality varied less.</p></div>
           <div class="w-card rt" style="left:1050px;top:530px;width:440px;height:220px">
-            <h4>어려운 과제일수록 향상 폭이 큼</h4>
-            <div class="dif"><span>기본</span><div class="bt"><i class="bar" style="width:59.5%;background:#8FA29E"></i></div><em>+23.8</em></div>
-            <div class="dif"><span>고급</span><div class="bt"><i class="bar" style="width:74%;background:#C9A27E"></i></div><em>+29.6</em></div>
-            <div class="dif"><span>전문가</span><div class="bt"><i class="bar" style="width:90.5%;background:#E39258"></i></div><em>+36.2</em></div>
+            <h4>Harder tasks gain more</h4>
+            <div class="dif"><span>Basic</span><div class="bt"><i class="bar" style="width:59.5%;background:#8FA29E"></i></div><em>+23.8</em></div>
+            <div class="dif"><span>Advanced</span><div class="bt"><i class="bar" style="width:74%;background:#C9A27E"></i></div><em>+29.6</em></div>
+            <div class="dif"><span>Expert</span><div class="bt"><i class="bar" style="width:90.5%;background:#E39258"></i></div><em>+36.2</em></div>
           </div>
-          <div class="a disc" id="s10disc" style="left:0;top:792px;width:1600px">n=15 · 저자가 직접 측정한 A/B 실험 · 제3자 재현 대기 중 · 출처 revfactory/claude-code-harness</div>
+          <div class="a disc" id="s10disc" style="left:0;top:792px;width:1600px">n=15 · A/B test measured by the author · awaiting third-party replication · source: revfactory/claude-code-harness</div>
         </section>
 
         <!-- ===== S11 START ===== -->
         <section class="scene" id="s11">
           <svg class="wires" viewBox="0 0 1600 900"></svg>
-          <div class="a s11big disp" id="s11big" style="left:110px;top:196px"><span class="gt">›</span>하네스 구성해줘</div>
-          <div class="a s11sub" id="s11sub" style="left:110px;top:346px">설치하고 프로젝트에서 이 한 줄을 요청하면 시작됩니다.</div>
-          <div class="a cmd" style="left:110px;top:428px;width:900px"><small>1 마켓플레이스 추가</small><code>/plugin marketplace add revfactory/harness</code></div>
-          <div class="a cmd" style="left:110px;top:508px;width:900px"><small>2 플러그인 설치</small><code>/plugin install harness@harness-marketplace</code></div>
-          <div class="a env" id="s11env" style="left:110px;top:610px">에이전트 팀 기능 켜기 · <code>CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1</code></div>
+          <div class="a s11big disp" id="s11big" style="left:110px;top:196px"><span class="gt">›</span>Build a harness</div>
+          <div class="a s11sub" id="s11sub" style="left:110px;top:346px">Install it, then make this one-line request in your project.</div>
+          <div class="a cmd" style="left:110px;top:428px;width:900px"><small>1 Add marketplace</small><code>/plugin marketplace add seanGSISG/harness</code></div>
+          <div class="a cmd" style="left:110px;top:508px;width:900px"><small>2 Install plugin</small><code>/plugin install harness@harness-marketplace</code></div>
+          <div class="a env" id="s11env" style="left:110px;top:610px">Turn on agent teams · <code>CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1</code></div>
           <div class="a conn2" id="s11conn" style="left:1330px;top:390px;width:150px;height:120px">harness</div>
         </section>
 
@@ -703,8 +704,8 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
         <div class="hud off" id="hud">
           <div class="a hud-title" id="hudTitle" style="left:64px;top:40px"><div class="hud-num" id="hudNum"></div><div class="hud-name" id="hudName"></div></div>
           <ol class="a tracker" id="tracker" style="left:1010px;top:50px;width:530px">
-            <li><b>0</b><span>감사</span></li><li><b>1</b><span>분석</span></li><li><b>2</b><span>설계</span></li><li><b>3</b><span>에이전트</span></li>
-            <li><b>4</b><span>스킬</span></li><li><b>5</b><span>통합</span></li><li><b>6</b><span>검증</span></li><li><b>7</b><span>진화</span></li>
+            <li><b>0</b><span>Audit</span></li><li><b>1</b><span>Analyze</span></li><li><b>2</b><span>Design</span></li><li><b>3</b><span>Agents</span></li>
+            <li><b>4</b><span>Skills</span></li><li><b>5</b><span>Integrate</span></li><li><b>6</b><span>Verify</span></li><li><b>7</b><span>Evolve</span></li>
           </ol>
         </div>
       </div>
@@ -715,14 +716,14 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
         <svg class="i-play" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z"/></svg>
         <svg class="i-pause" viewBox="0 0 16 16"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/></svg>
         <svg class="i-replay" viewBox="0 0 16 16"><path d="M8 2.5a5.5 5.5 0 1 1-5.2 3.7l1.4.5A4 4 0 1 0 8 4v2L4.5 3.2 8 .5z"/></svg>
-        <span class="lbl" id="bPlayLbl">재생</span>
+        <span class="lbl" id="bPlayLbl">Play</span>
       </button>
-      <button class="btn" id="bPrev" type="button" aria-label="이전 장면"><svg viewBox="0 0 16 16"><path d="M3 2.5h2v11H3zM13 2.5v11L6 8z"/></svg></button>
-      <button class="btn" id="bNext" type="button" aria-label="다음 장면"><svg viewBox="0 0 16 16"><path d="M11 2.5h2v11h-2zM3 2.5v11L10 8z"/></svg></button>
+      <button class="btn" id="bPrev" type="button" aria-label="Previous scene"><svg viewBox="0 0 16 16"><path d="M3 2.5h2v11H3zM13 2.5v11L6 8z"/></svg></button>
+      <button class="btn" id="bNext" type="button" aria-label="Next scene"><svg viewBox="0 0 16 16"><path d="M11 2.5h2v11h-2zM3 2.5v11L10 8z"/></svg></button>
       <span class="time"><span id="tNow">0:00</span> / <span id="tAll">0:00</span></span>
-      <div class="track" id="track" role="slider" tabindex="0" aria-label="재생 위치" aria-valuemin="0"></div>
-      <button class="btn" id="bSpeed" type="button" aria-label="재생 속도">1×</button>
-      <button class="btn" id="bFs" type="button" aria-label="전체 화면"><svg viewBox="0 0 16 16"><path d="M2 2h5v2H4v3H2zM9 2h5v5h-2V4H9zM2 9h2v3h3v2H2zM12 9h2v5H9v-2h3z"/></svg></button>
+      <div class="track" id="track" role="slider" tabindex="0" aria-label="Playback position" aria-valuemin="0"></div>
+      <button class="btn" id="bSpeed" type="button" aria-label="Playback speed">1×</button>
+      <button class="btn" id="bFs" type="button" aria-label="Full screen"><svg viewBox="0 0 16 16"><path d="M2 2h5v2H4v3H2zM9 2h5v5h-2V4H9zM2 9h2v3h3v2H2zM12 9h2v5H9v-2h3z"/></svg></button>
     </div>
 
     <div class="caption" id="caption" aria-live="polite">
@@ -732,14 +733,14 @@ svg.wires{position:absolute;left:0;top:0;width:1600px;height:900px;overflow:visi
   </section>
 
   <section class="chapters">
-    <h2>장면 목록</h2>
+    <h2>Scenes</h2>
     <ol class="chap-list" id="chapList"></ol>
   </section>
 
   <footer>
-    <p>애니메이션 속 리서치 팀은 harness 저장소의 <code>references/team-examples.md</code> 예시 1을 바탕으로 했습니다. 스킬 이름, 파일 이름, 날짜는 설명을 위해 붙인 예시입니다.</p>
-    <p>효과 수치는 <a href="https://github.com/revfactory/claude-code-harness" target="_blank" rel="noopener">revfactory/claude-code-harness</a>의 A/B 실험 결과입니다. 과제 15개를 저자가 직접 측정했고, 제3자 재현은 아직 없습니다.</p>
-    <p><kbd>Space</kbd> 재생·일시정지 · <kbd>←</kbd> <kbd>→</kbd> 이전·다음 장면 · 화면을 클릭해도 재생하거나 멈출 수 있습니다.</p>
+    <p>The research team in the animation is based on Example 1 in <code>references/team-examples.md</code> in the harness repo. The skill names, file names, and dates are examples for illustration.</p>
+    <p>The effect figures are A/B test results from <a href="https://github.com/revfactory/claude-code-harness" target="_blank" rel="noopener">revfactory/claude-code-harness</a>. The author measured 15 tasks; no third party has reproduced them yet.</p>
+    <p><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> previous/next scene · You can also click the stage to play or pause.</p>
   </footer>
 </div>
 
@@ -753,25 +754,25 @@ const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const S=i=>document.getElementById('s'+i);
 const C={copper:'#E39258',blue:'#5AA2FF',yellow:'#F2C14E',teal:'#3CC8C0',violet:'#B08CFF',pink:'#F06FA8',ok:'#8BD88F',faint:'#4A5E64',dim:'#8FA29E',text:'#E7EEEB'};
 const RS=[
-  {id:'official',role:'공식 발표·블로그',c:C.blue},
-  {id:'media',role:'미디어·투자 동향',c:C.yellow},
-  {id:'community',role:'커뮤니티·SNS 반응',c:C.teal},
-  {id:'background',role:'배경·경쟁·학술',c:C.violet}
+  {id:'official',role:'Official news · blogs',c:C.blue},
+  {id:'media',role:'Media · investment',c:C.yellow},
+  {id:'community',role:'Community · social',c:C.teal},
+  {id:'background',role:'Background · rivals',c:C.violet}
 ];
 
 const CH=[
- {num:'INTRO',name:'문장 하나가 팀이 된다',phase:null,dur:10,rest:8.9,cap:'Claude Code에서 ‘하네스 구성해줘’라고 요청하면 harness 스킬이 발동합니다. 하네스는 요청 한 줄을 읽고 여덟 단계를 거쳐 전문 에이전트 팀과 그 팀이 쓸 스킬을 만듭니다.'},
- {num:'PHASE 0',name:'현황 감사',phase:0,dur:8,rest:6.6,cap:'먼저 프로젝트에 하네스가 이미 있는지 확인합니다. .claude/agents/와 .claude/skills/가 비어 있고 CLAUDE.md에도 기록이 없으므로, 처음부터 새로 만드는 쪽으로 정합니다.'},
- {num:'PHASE 1',name:'도메인 분석',phase:1,dur:9,rest:7.6,cap:'요청을 뜯어봅니다. 조사할 영역이 네 곳이고, 네 가지 조사는 서로 결과를 기다릴 필요가 없으며, 마지막에 보고서 하나로 합쳐야 한다는 점을 찾아냅니다. 사용자가 쓰는 용어를 보고 설명할 때의 말투도 정합니다.'},
- {num:'PHASE 2',name:'팀 아키텍처 설계',phase:2,dur:13,rest:11.6,cap:'여섯 가지 팀 아키텍처 가운데 이 일에 맞는 것을 고릅니다. 네 방향을 동시에 조사해 한곳에 모으는 일이므로 팬아웃/팬인을 택합니다. 조사하다 찾은 내용을 팀원끼리 나눠야 하므로 실행 방식은 에이전트 팀으로 정합니다.'},
- {num:'PHASE 3',name:'에이전트 정의',phase:3,dur:10,rest:8.6,cap:'팀원마다 역할 파일을 하나씩 만듭니다. 무엇을 맡는지, 무엇을 받아 무엇을 내놓는지, 누구와 어떻게 연락하는지를 .claude/agents/ 아래 Markdown 파일에 적습니다. 파일로 남겨야 다음 세션에서도 같은 팀을 다시 부를 수 있습니다.'},
- {num:'PHASE 4',name:'스킬 생성',phase:4,dur:12,rest:10.6,cap:'에이전트 파일에는 누가 일하는지를, 스킬에는 그 일을 어떻게 하는지를 적습니다. 스킬은 평소에 이름과 설명만 컨텍스트에 올려 두고, 발동하면 본문을 읽고, 참고 자료는 필요할 때만 불러옵니다.'},
- {num:'PHASE 5',name:'통합·오케스트레이션',phase:5,dur:13,rest:11.5,cap:'오케스트레이터 스킬이 팀원들을 하나로 묶습니다. 누가 언제 어떤 순서로 일하는지, 결과를 어디에 남기는지, 실패하면 어떻게 하는지를 정합니다. CLAUDE.md에는 이 스킬을 부르는 규칙과 변경 이력만 남깁니다.'},
- {num:'PHASE 6',name:'검증·테스트',phase:6,dur:11,rest:9.6,cap:'만든 하네스를 실제로 돌려 봅니다. 파일이 제자리에 있는지, 스킬이 있을 때 결과가 나아지는지, 스킬이 발동해야 할 때만 발동하는지, 단계 사이에 데이터가 끊기는 곳은 없는지 확인합니다.'},
- {num:'PHASE 7',name:'하네스 진화',phase:7,dur:10,rest:8.6,cap:'하네스는 한 번 만들고 끝나지 않습니다. 실행이 끝날 때마다 피드백을 받아 스킬, 에이전트, 오케스트레이터 가운데 고칠 곳을 고르고, 바꾼 내용을 CLAUDE.md 변경 이력에 적습니다.'},
- {num:'RUN',name:'다음 세션에서 실행',phase:null,dur:14,rest:12.8,cap:'새 세션에서 리서치를 요청하면 CLAUDE.md의 규칙이 오케스트레이터를 부릅니다. 리더가 팀을 꾸려 작업 네 개를 나눠 주면, 팀원들은 서로 메시지를 주고받으며 조사하고 결과를 _workspace/에 남깁니다. 리더는 이 파일들을 읽어 종합 보고서를 씁니다.'},
- {num:'RESULT',name:'효과 측정',phase:null,dur:10,rest:8.6,cap:'저자가 소프트웨어 과제 15개로 A/B 실험을 했습니다. 하네스를 쓰면 평균 품질 점수가 49.5점에서 79.3점으로 60% 올랐고, 15개 과제 모두에서 앞섰습니다. 과제가 어려울수록 차이가 컸습니다. 저자가 직접 측정한 결과이고 제3자 재현은 아직 없습니다.'},
- {num:'START',name:'시작하기',phase:null,dur:7,rest:6.0,last:true,cap:'마켓플레이스를 추가하고 플러그인을 설치한 뒤, 프로젝트에서 ‘하네스 구성해줘’라고 요청하면 됩니다. 에이전트 팀 기능을 쓰려면 환경 변수 CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1을 설정해야 합니다.'}
+ {num:'INTRO',name:'One sentence becomes a team',phase:null,dur:10,rest:8.9,cap:'Ask “Build a harness” in Claude Code and the harness skill triggers. The harness reads that one-line request and goes through eight phases to build a team of specialist agents and the skills that team will use.'},
+ {num:'PHASE 0',name:'Audit current state',phase:0,dur:8,rest:6.6,cap:'First, it checks whether the project already has a harness. .claude/agents/ and .claude/skills/ are empty and CLAUDE.md has no record, so it decides to build from scratch.'},
+ {num:'PHASE 1',name:'Domain analysis',phase:1,dur:9,rest:7.6,cap:'It takes the request apart. It finds four areas to research, sees that the four tasks need not wait for each other’s results, and sees that they must merge into one report at the end. It also sets the tone of its explanations from the terms the user uses.'},
+ {num:'PHASE 2',name:'Team architecture design',phase:2,dur:13,rest:11.6,cap:'It picks the team architecture that fits this job from six options. The job researches four angles at once and gathers the results in one place, so it picks fan-out/fan-in. Members must share what they find during research, so the execution mode is an agent team.'},
+ {num:'PHASE 3',name:'Agent definition',phase:3,dur:10,rest:8.6,cap:'It makes one role file per team member. A Markdown file under .claude/agents/ records what the member owns, what it takes in and puts out, and whom it contacts and how. Only a saved file lets the next session call the same team again.'},
+ {num:'PHASE 4',name:'Skill creation',phase:4,dur:12,rest:10.6,cap:'Agent files say who does the work. Skills say how to do it. Normally a skill keeps only its name and description in context. When it triggers, it reads its body, and it loads reference material only when needed.'},
+ {num:'PHASE 5',name:'Integration & orchestration',phase:5,dur:13,rest:11.5,cap:'The orchestrator skill ties the members together. It sets who works when and in what order, where results go, and what to do on failure. CLAUDE.md keeps only the rule that calls this skill and the change history.'},
+ {num:'PHASE 6',name:'Verification & testing',phase:6,dur:11,rest:9.6,cap:'It runs the new harness for real. It checks that the files are in place, that results improve with the skill, that the skill triggers only when it should, and that no data path breaks between steps.'},
+ {num:'PHASE 7',name:'Harness evolution',phase:7,dur:10,rest:8.6,cap:'A harness is not built once and done. After each run, it takes feedback, picks what to fix among the skills, agents, and orchestrator, and records the change in the CLAUDE.md change history.'},
+ {num:'RUN',name:'Running in the next session',phase:null,dur:14,rest:12.8,cap:'In a new session, a research request makes the CLAUDE.md rule call the orchestrator. The leader forms the team and hands out four tasks. Members message each other as they research and leave their results in _workspace/. The leader reads those files and writes the synthesis report.'},
+ {num:'RESULT',name:'Measuring the effect',phase:null,dur:10,rest:8.6,cap:'The author ran an A/B test on 15 software tasks. With the harness, the average quality score rose 60%, from 49.5 to 79.3, and it led on all 15 tasks. The harder the task, the bigger the gap. The author measured this; no third party has reproduced it yet.'},
+ {num:'START',name:'Getting started',phase:null,dur:7,rest:6.0,last:true,cap:'Add the marketplace, install the plugin, and then ask “Build a harness” in your project. To use the agent team feature, set the environment variable CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1.'}
 ];
 let acc=0; CH.forEach(c=>{c.start=acc; acc+=c.dur;}); const TOTAL=acc;
 
@@ -799,18 +800,18 @@ function mini(nodes,edges,extra,r){
 
 /* ---------- generated scene parts ---------- */
 const PAT=[
-  {n:'파이프라인',d:'앞 단계 결과를 받아 다음 단계로',m:mini([[20,60],[73,60],[127,60],[180,60]],[[0,1],[1,2],[2,3]])},
-  {n:'팬아웃/팬인',d:'나눠서 동시에 하고 한곳에 모음',m:mini([[18,60],[100,18],[100,60],[100,102],[182,60]],[[0,1],[0,2],[0,3],[1,4],[2,4],[3,4]])},
-  {n:'전문가 풀',d:'상황에 맞는 전문가만 불러냄',m:mini([[24,60],[164,18],[164,60],[164,102]],[[0,1,1],[0,2],[0,3,1]])},
-  {n:'생성-검증',d:'만들고 검수하고 다시 만듦',m:mini([[45,60],[155,60]],[],'<path class="mk" d="M58,50 Q100,12 142,50" fill="none" stroke="#56686C" stroke-width="2.5"/><path class="mk" d="M142,70 Q100,108 58,70" fill="none" stroke="#56686C" stroke-width="2.5" stroke-dasharray="4 5"/>')},
-  {n:'감독자',d:'중앙에서 상태를 보며 일을 나눔',m:mini([[100,18],[36,100],[100,100],[164,100]],[[0,1],[0,2],[0,3],[1,2,1],[2,3,1]])},
-  {n:'계층적 위임',d:'위에서 아래로 나눠 맡김',m:mini([[100,14],[55,60],[145,60],[30,106],[80,106],[120,106],[170,106]],[[0,1],[0,2],[1,3],[1,4],[2,5],[2,6]],'',8)}
+  {n:'Pipeline',d:'Each step passes its result to the next',m:mini([[20,60],[73,60],[127,60],[180,60]],[[0,1],[1,2],[2,3]])},
+  {n:'Fan-out/fan-in',d:'Split, run at once, gather in one place',m:mini([[18,60],[100,18],[100,60],[100,102],[182,60]],[[0,1],[0,2],[0,3],[1,4],[2,4],[3,4]])},
+  {n:'Expert pool',d:'Calls only the expert the case needs',m:mini([[24,60],[164,18],[164,60],[164,102]],[[0,1,1],[0,2],[0,3,1]])},
+  {n:'Producer-reviewer',d:'Make, review, and make again',m:mini([[45,60],[155,60]],[],'<path class="mk" d="M58,50 Q100,12 142,50" fill="none" stroke="#56686C" stroke-width="2.5"/><path class="mk" d="M142,70 Q100,108 58,70" fill="none" stroke="#56686C" stroke-width="2.5" stroke-dasharray="4 5"/>')},
+  {n:'Supervisor',d:'Watches state centrally and assigns work',m:mini([[100,18],[36,100],[100,100],[164,100]],[[0,1],[0,2],[0,3],[1,2,1],[2,3,1]])},
+  {n:'Hierarchical delegation',d:'Delegates work from the top down',m:mini([[100,14],[55,60],[145,60],[30,106],[80,106],[120,106],[170,106]],[[0,1],[0,2],[1,3],[1,4],[2,5],[2,6]],'',8)}
 ];
 const TPOS=[[120,190],[580,190],[1040,190],[120,470],[580,470],[1040,470]];
-$('#s3tiles').innerHTML=PAT.map((p,i)=>`<div class="w-card tile" style="left:${TPOS[i][0]}px;top:${TPOS[i][1]}px;width:440px;height:250px"><b>${p.n}</b><span>${p.d}</span>${p.m}${i===1?'<em class="stamp">선택</em>':''}</div>`).join('');
+$('#s3tiles').innerHTML=PAT.map((p,i)=>`<div class="w-card tile" style="left:${TPOS[i][0]}px;top:${TPOS[i][1]}px;width:440px;height:250px"><b>${p.n}</b><span>${p.d}</span>${p.m}${i===1?'<em class="stamp">Chosen</em>':''}</div>`).join('');
 
 S(4).insertAdjacentHTML('beforeend',
-  nodeH({id:'s4lead',x:110,y:440,w:280,h:110,c:C.copper,nm:'leader',rl:'리더 · 메인 세션'})+
+  nodeH({id:'s4lead',x:110,y:440,w:280,h:110,c:C.copper,nm:'leader',rl:'Leader · main session'})+
   RS.map((r,i)=>nodeH({cls:'s4r',x:530,y:200+i*140,w:340,h:104,c:r.c,nm:r.id+'-researcher',rl:r.role})).join('')+
   RS.map((r,i)=>`<div class="a tab" style="left:1000px;top:${200+i*52}px;width:500px;--c:${r.c}">.claude/agents/${r.id}-researcher.md</div>`).join(''));
 
@@ -822,9 +823,9 @@ S(6).insertAdjacentHTML('beforeend',
   RS.map((r,i)=>nodeH({cls:'s6a',x:100,y:190+i*110,w:280,h:76,c:r.c,nm:r.id,rl:r.role})).join(''));
 
 S(9).insertAdjacentHTML('beforeend',
-  nodeH({id:'s9lead',x:110,y:470,w:280,h:110,c:C.copper,nm:'leader',rl:'리더 · 메인 세션'})+
+  nodeH({id:'s9lead',x:110,y:470,w:280,h:110,c:C.copper,nm:'leader',rl:'Leader · main session'})+
   RS.map((r,i)=>nodeH({cls:'s9r',x:560,y:320+i*120,w:330,h:86,c:r.c,nm:r.id,rl:r.role,
-    extra:'<div class="rs-st"><span class="st-run">조사 중</span><span class="st-done">완료</span></div><div class="prog"><i></i></div>'})).join(''));
+    extra:'<div class="rs-st"><span class="st-run">Working</span><span class="st-done">Done</span></div><div class="prog"><i></i></div>'})).join(''));
 
 /* ---------- timeline helpers ---------- */
 const tl=gsap.timeline({paused:true,onUpdate:sync,onComplete:()=>setBtn()});
@@ -857,9 +858,9 @@ const SEL={borderColor:C.copper,backgroundColor:'rgba(227,146,88,.12)',duration:
 /* ---------- scenes ---------- */
 function b0(t){
   const s=S(0), svg=$('svg',s);
-  type($('#s0t1'),'리서치 ',t+.6,.3);
-  type($('#s0t2'),'하네스 구성해줘',t+.9,.7);
-  type($('#s0t3'),'. 공식 발표·미디어·커뮤니티·배경 자료를 동시에 조사해서 종합 보고서를 쓰는 팀으로.',t+1.6,2.1);
+  type($('#s0t1'),'',t+.6,.3);
+  type($('#s0t2'),'Build a research harness',t+.9,.7);
+  type($('#s0t3'),': a team that researches official news, media, community, and background in parallel and writes a synthesis report.',t+1.6,2.1);
   hide('#s0chip');
   tl.to('#s0t2',{backgroundColor:'rgba(227,146,88,.24)',color:'#F4B488',duration:.35},t+3.9);
   pop('#s0chip',t+4.0,{fromScale:.6,fromY:0});
@@ -1051,7 +1052,7 @@ function b8(t){
 function b9(t){
   const s=S(9), svg=$('svg',s);
   pop('#s9prompt',t+.2);
-  type($('#s9t'),'AI 반도체 시장 동향 조사해줘',t+.5,1.1);
+  type($('#s9t'),'Research AI chip market trends',t+.5,1.1);
   draw(wire(svg,'M750,218 L830,220',C.copper),t+1.9,.35);
   pop('#s9c1',t+2.1,{fromScale:.85,fromY:0}); tl.to('#s9c1',{borderColor:C.copper,duration:.3},t+2.2);
   draw(wire(svg,'M1080,220 L1160,220',C.copper),t+2.4,.35);
@@ -1179,7 +1180,7 @@ function sync(){
 function setBtn(){
   const ended=tl.progress()>=1, playing=!tl.paused()&&!ended;
   bPlay.dataset.state=ended?'end':(playing?'playing':'paused');
-  $('#bPlayLbl').textContent=ended?'다시 보기':(playing?'일시정지':'재생');
+  $('#bPlayLbl').textContent=ended?'Replay':(playing?'Pause':'Play');
 }
 function toggle(){ if(tl.progress()>=1) tl.restart(); else if(tl.paused()) tl.play(); else tl.pause(); setBtn(); }
 function goChapter(i){
